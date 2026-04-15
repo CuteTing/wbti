@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Local history/temp
+.history/
+*.log
+
+# Archives
+*.rar
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
